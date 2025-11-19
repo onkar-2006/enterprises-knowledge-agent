@@ -1,0 +1,15 @@
+langchain
+langsmith
+langgraph
+langchain-groq
+langsmith
+langchain-core
+langchain-community
+smtp
+email
+pydantic
+fastapi
+pydantic-settings
+uvicorn
+pytest
+pymysql
