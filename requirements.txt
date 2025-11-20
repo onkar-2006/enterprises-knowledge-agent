@@ -9,7 +9,13 @@ smtp
 email
 pydantic
 fastapi
+uvicorn
 pydantic-settings
 uvicorn
 pytest
 pymysql
+langchain-qdrant
+langchain_qdrant
+qdrant-client
+
+
